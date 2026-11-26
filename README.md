@@ -119,4 +119,4 @@ Ubimex busca que las personas con barreras de movilidad o dificultades para acce
 
 ### Enlace del prototipo demostrable
 * **Enlace interactivo:
-* **Enlace interactivo:** https://drive.google.com/file/d/1zN0kYWgy_gRwMd8Ol0x6-HN8GZT24dhb/view?usp=sharing
+* **Enlace interactivo:** (https://drive.google.com/file/d/1zN0kYWgy_gRwMd8Ol0x6-HN8GZT24dhb/view?usp=sharing)
