@@ -116,3 +116,7 @@ Para habilitar las funciones de geolocalización, trazado de rutas e inteligenci
 
 ### Impacto esperado
 Ubimex busca que las personas con barreras de movilidad o dificultades para acceder a información urbana clara puedan desplazarse, consultar su entorno y reaccionar ante emergencias con mayor autonomía, confianza y equidad en su vida diaria.
+
+### Enlace del prototipo demostrable
+* **Enlace interactivo:
+* **Enlace interactivo:** https://drive.google.com/file/d/1zN0kYWgy_gRwMd8Ol0x6-HN8GZT24dhb/view?usp=sharing
